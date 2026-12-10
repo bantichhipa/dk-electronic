@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="DK Electronic Jaipur - Expert AC, Washing Machine, Refrigerator, Microwave & LED TV Repair and Service in Sanganer, Pratap Nagar, Mansarovar & Chokhi Dhani.">
+<title>DK Electronic | Home Appliance Repair Jaipur</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: sans-serif; }
+  body { background: #0b1120; color: #f8fafc; line-height: 1.5; padding-bottom: 70px; }
+  .nav { background: #0f172a; padding: 14px 18px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #1e293b; position: sticky; top: 0; z-index: 99; }
+  .brand { font-size: 20px; font-weight: 900; color: #fff; }
+  .brand span { color: #38bdf8; }
+  .top-btn { background: #f59e0b; color: #000; padding: 7px 14px; border-radius: 6px; text-decoration: none; font-weight: 800; font-size: 13px; }
+  .hero { background: radial-gradient(circle at top right, #1e3a8a, #0b1120 75%); padding: 30px 16px; text-align: center; border-bottom: 1px solid #1e293b; }
+  .clock-box { background: #020617; border: 2px solid #38bdf8; border-radius: 14px; padding: 14px; max-width: 330px; margin: 0 auto 18px; box-shadow: 0 0 20px rgba(56, 189, 248, 0.3); }
+  #digiTime { font-family: monospace; font-size: 30px; font-weight: 900; color: #38bdf8; letter-spacing: 2px; }
+  #digiDate { font-size: 13px; color: #cbd5e1; margin-top: 3px; }
+  #shopStatus { display: inline-block; margin-top: 6px; padding: 3px 10px; border-radius: 20px; font-size: 11px; font-weight: 800; background: rgba(34,197,94,0.2); color: #4ade80; border: 1px solid #22c55e; }
+  .hero h1 { font-size: 26px; font-weight: 900; margin-bottom: 10px; }
+  .hero h1 span { color: #f59e0b; }
+  .hero p { color: #94a3b8; font-size: 14px; margin-bottom: 18px; }
+  .btns { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  .btn { padding: 12px 16px; border-radius: 8px; text-decoration: none; font-weight: 800; font-size: 14px; flex: 1; min-width: 140px; max-width: 200px; text-align: center; }
+  .b-call { background: #f59e0b; color: #0b1120; }
+  .b-wa { background: #22c55e; color: #fff; }
+  .b-rev { background: #fff; color: #0b1120; max-width: 410px; width: 100%; }
+  .wrap { max-width: 850px; margin: 0 auto; padding: 10px 16px; }
+  .title { margin: 24px 0 12px; border-left: 4px solid #f59e0b; padding-left: 10px; font-size: 20px; font-weight: 800; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+  .card { background: #1e293b; border-radius: 10px; padding: 15px; border: 1px solid #334155; }
+  .card h3 { font-size: 17px; color: #38bdf8; margin-bottom: 5px; }
+  .card p { font-size: 13px; color: #cbd5e1; margin-bottom: 10px; }
+  .card a { color: #f59e0b; font-weight: 700; font-size: 13px; text-decoration: none; }
+  .form-box { background: #1e293b; border: 1px solid #38bdf8; border-radius: 12px; padding: 18px; margin: 24px 0; }
+  .inp { width: 100%; background: #0b1120; border: 1px solid #334155; color: #fff; padding: 11px; border-radius: 8px; margin-top: 10px; font-size: 14px; }
+  .sub-btn { width: 100%; background: #22c55e; color: #fff; border: none; padding: 13px; border-radius: 8px; font-size: 15px; font-weight: 800; margin-top: 12px; cursor: pointer; }
+  .rev-box { background: #172554; border: 2px solid #f59e0b; border-radius: 12px; padding: 20px 15px; text-align: center; margin: 24px 0; }
+  .stars { color: #f59e0b; font-size: 22px; letter-spacing: 3px; }
+  .slogan { color: #fde68a; font-size: 15px; font-weight: 700; margin: 8px 0; font-style: italic; }
+  .g-btn { display: inline-block; background: #f59e0b; color: #0b1120; padding: 12px 22px; border-radius: 8px; text-decoration: none; font-weight: 900; font-size: 14px; margin-top: 12px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { background: #1e293b; border: 1px solid #38bdf8; padding: 6px 14px; border-radius: 50px; font-size: 13px; font-weight: 700; }
+  .shop { background: #1e293b; border-radius: 12px; padding: 16px; margin-top: 20px; border: 1px solid #334155; font-size: 14px; }
+  .shop p { margin: 6px 0; color: #cbd5e1; }
+  .shop strong { color: #f59e0b; }
+  .bar { position: fixed; bottom: 0; left: 0; right: 0; display: flex; z-index: 999; }
+  .bar a { flex: 1; text-align: center; padding: 14px; font-weight: 800; text-decoration: none; font-size: 15px; }
+</style>
+</head>
+<body>
+
+<div class="nav">
+  <div class="brand">DK <span>ELECTRONIC</span></div>
+  <a href="tel:+919351723937" class="top-btn">CALL NOW</a>
+</div>
+
+<div class="hero">
+  <div class="clock-box">
+    <div id="digiTime">00:00:00</div>
+    <div id="digiDate">Jaipur, Rajasthan</div>
+    <div id="shopStatus">● SERVICE AVAILABLE</div>
+  </div>
+  <h1>Expert Repair for <span>All Home Appliances</span></h1>
+  <p>Fast, guaranteed doorstep repairing for AC, Washing Machine, Refrigerator, Microwave & LED TV in Jaipur.</p>
+  <div class="btns">
+    <a href="tel:+919351723937" class="btn b-call">📞 9351723937</a>
+    <a href="https://wa.me" class="btn b-wa">💬 WhatsApp Now</a>
+    <a href="https://g.page" target="_blank" class="btn b-rev">⭐ Rate Us on Google</a>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="title">🛠️ Our Repair Services</div>
+  <div class="grid">
+    <div class="card"><h3>❄️ AC Repair & Service</h3><p>Split & Window AC service, gas refilling & cooling repair.</p><a href="#book">Book AC Service →</a></div>
+    <div class="card"><h3>🧺 Washing Machine Repair</h3><p>Front load, top load & semi-automatic drum & motor repair.</p><a href="#book">Book Machine Repair →</a></div>
+    <div class="card"><h3>🧊 Refrigerator Repair</h3><p>Single & double door fridge cooling & gas charging.</p><a href="#book">Book Fridge Repair →</a></div>
+    <div class="card"><h3>♨️ Microwave Oven Repair</h3><p>Heating issue, magnetron & touch keypad repair.</p><a href="#book">Book Microwave Repair →</a></div>
+    <div class="card"><h3>📺 LED TV Repair & Service</h3><p>Smart & LED TV backlight, display & sound repair.</p><a href="#book">Book TV Repair →</a></div>
+  </div>
+
+  <div class="form-box" id="book">
+    <h2 style="font-size:19px;">⚡ Quick Service Booking</h2>
+    <input type="text" id="cname" class="inp" placeholder="Your Name (Apna Naam)">
+    <select id="capp" class="inp">
+      <option value="AC Repair">❄️ AC Repair & Service</option>
+      <option value="Washing Machine Repair">🧺 Washing Machine Repair</option>
+      <option value="Refrigerator Repair">🧊 Refrigerator Repair</option>
+      <option value="Microwave Repair">♨️ Microwave Oven Repair</option>
+      <option value="LED TV Repair">📺 LED TV Repair</option>
+    </select>
+    <select id="carea" class="inp">
+      <option value="Sanganer">📍 Sanganer</option>
+      <option value="Pratap Nagar">📍 Pratap Nagar</option>
+      <option value="Mansarovar">📍 Mansarovar</option>
+      <option value="Chokhi Dhani">📍 Chokhi Dhani</option>
+    </select>
+    <button class="sub-btn" onclick="bookNow()">💬 Send Booking on WhatsApp</button>
+  </div>
+
+  <div class="rev-box">
+    <div class="stars">★★★★★</div>
+    <h2 style="font-size:20px; margin-top:4px;">Happy With Our Service?</h2>
+    <div class="slogan">"Aapka Ek 5-Star Review Hamari Mehnat Ka Sabse Bada Inaam Hai!"</div>
+    <p style="font-size:13px; color:#cbd5e1;">Yadi aapko DK Electronic ki service pasand aayi, toh kripya Google par apna anubhav zaroor likhein.</p>
+    <a href="https://g.page" target="_blank" class="g-btn">⭐ Give Us a 5-Star Review on Google</a>
+  </div>
+
+  <div class="title">📍 Service Areas in Jaipur</div>
+  <div class="chips">
+    <div class="chip">Sanganer</div>
+    <div class="chip">Pratap Nagar</div>
+    <div class="chip">Mansarovar</div>
+    <div class="chip">Chokhi Dhani</div>
+  </div>
+
+  <div class="shop">
+    <h3 style="margin-bottom:8px;">🏪 Shop Address & Contact</h3>
+    <p><strong>Business:</strong> DK Electronic</p>
+    <p><strong>Address:</strong> Shop 1, Sanganer, Malpura Gate, Near Kohinoor Cinema, Jaipur</p>
+    <p><strong>Phone / WhatsApp:</strong> +91 9351723937</p>
+    <p><strong>Timing:</strong> 9:00 AM – 9:00 PM (All 7 Days)</p>
+  </div>
+</div>
+
+<div class="bar">
+  <a href="tel:+919351723937" class="b-call">📞 Call: 9351723937</a>
+  <a href="https://wa.me" class="b-wa">💬 WhatsApp</a>
+</div>
+
+<script>
+function startClock() {
+  var d = new Date();
+  var h = d.getHours(), m = d.getMinutes(), s = d.getSeconds();
+  var ampm = h >= 12 ? 'PM' : 'AM';
+  var st = document.getElementById("shopStatus");
+  st.innerHTML = (h >= 9 && h < 21) ? "● SHOP OPEN NOW (9 AM - 9 PM)" : "● BOOK ONLINE FOR TOMORROW";
+  h = h % 12 || 12;
+  document.getElementById("digiTime").innerHTML =
+    (h<10?'0'+h:h) + ":" + (m<10?'0'+m:m) + ":" + (s<10?'0'+s:s) + " " + ampm;
+  document.getElementById("digiDate").innerHTML = d.toDateString();
+}
+setInterval(startClock, 1000);
+startClock();
+
+function bookNow() {
+  var n = document.getElementById("cname").value || "Customer";
+  var a = document.getElementById("capp").value;
+  var l = document.getElementById("carea").value;
+  var msg = "Hello DK Electronic, mera naam " + n + " hai. Mujhe " + l + " mein " + a + " ki service chahiye.";
+  window.open("https://wa.me" + encodeURIComponent(msg), "_blank");
+}
+</script>
+</body>
+</html>
